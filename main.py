@@ -2,6 +2,11 @@ import os, base64, json
 if os.getenv("GOOGLE_CREDENTIALS_BASE64"):
     with open("credentials.json", "w") as f:
         f.write(base64.b64decode(os.getenv("GOOGLE_CREDENTIALS_BASE64")).decode())
+
+# Отключаем бота на Railway если задана переменная
+if os.getenv("RAILWAY_DISABLED"):
+    print("Бот отключён через RAILWAY_DISABLED")
+    exit(0)
 import asyncio
 from vkbottle.bot import Bot
 from config import VK_TOKEN
