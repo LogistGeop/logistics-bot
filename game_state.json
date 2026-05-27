@@ -368,59 +368,59 @@
       "status": "свободен"
     },
     {
-      "id": "XX-К-1",
+      "id": "IN-К-1",
       "type": "корабль",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-К-2",
+      "id": "IN-К-2",
       "type": "корабль",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "в рейсе"
     },
     {
-      "id": "XX-К-3",
+      "id": "IN-К-3",
       "type": "корабль",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-К-4",
+      "id": "IN-К-4",
       "type": "корабль",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-П-1",
+      "id": "IN-П-1",
       "type": "поезд",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-П-2",
+      "id": "IN-П-2",
       "type": "поезд",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-С-1",
+      "id": "IN-С-1",
       "type": "самолёт",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-П-3",
+      "id": "IN-П-3",
       "type": "поезд",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
@@ -431,52 +431,52 @@
       "status": "свободен"
     },
     {
-      "id": "XX-К-6",
+      "id": "LA-К-6",
       "type": "корабль",
       "hub": "Латинская Америка",
-      "country": "XX",
+      "country": "LA",
       "status": "в рейсе"
     },
     {
-      "id": "XX-К-7",
+      "id": "ME-К-7",
       "type": "корабль",
       "hub": "Ближний Восток",
-      "country": "XX",
+      "country": "ME",
       "status": "свободен"
     },
     {
-      "id": "XX-К-8",
+      "id": "AF-К-8",
       "type": "корабль",
       "hub": "Африка",
-      "country": "XX",
+      "country": "AF",
       "status": "в рейсе"
     },
     {
-      "id": "XX-П-4",
+      "id": "IN-П-4",
       "type": "поезд",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-К-9",
+      "id": "IN-К-9",
       "type": "корабль",
       "hub": "Индия",
-      "country": "XX",
+      "country": "IN",
       "status": "свободен"
     },
     {
-      "id": "XX-К-10",
+      "id": "ME-К-10",
       "type": "корабль",
       "hub": "Ближний Восток",
-      "country": "XX",
+      "country": "ME",
       "status": "свободен"
     },
     {
-      "id": "XX-К-11",
+      "id": "LA-К-11",
       "type": "корабль",
       "hub": "Латинская Америка",
-      "country": "XX",
+      "country": "LA",
       "status": "свободен"
     }
   ],
@@ -518,7 +518,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-1",
+      "transport_id": "IN-К-1",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Вашингтон",
@@ -535,7 +535,7 @@
     {
       "sender_id": 558406512,
       "sender_name": "Аделина Яшкевич",
-      "transport_id": "XX-П-1",
+      "transport_id": "IN-П-1",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -552,7 +552,7 @@
     {
       "sender_id": 558406512,
       "sender_name": "Аделина Яшкевич",
-      "transport_id": "XX-П-2",
+      "transport_id": "IN-П-2",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -569,7 +569,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-5",
+      "transport_id": "LA-К-5",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Вашингтон",
@@ -586,7 +586,7 @@
     {
       "sender_id": 558406512,
       "sender_name": "Аделина Яшкевич",
-      "transport_id": "XX-С-1",
+      "transport_id": "IN-С-1",
       "transport_type": "самолёт",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -603,7 +603,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-5",
+      "transport_id": "LA-К-5",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Техас",
@@ -620,7 +620,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-2",
+      "transport_id": "IN-П-2",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -637,7 +637,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-3",
+      "transport_id": "IN-П-3",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -722,7 +722,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-7",
+      "transport_id": "ME-К-7",
       "transport_type": "корабль",
       "hub_from": "Ближний Восток",
       "hub_to": "Шанхай",
@@ -739,7 +739,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-8",
+      "transport_id": "AF-К-8",
       "transport_type": "корабль",
       "hub_from": "Африка",
       "hub_to": "Техас",
@@ -756,7 +756,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-6",
+      "transport_id": "LA-К-6",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Вашингтон",
@@ -773,7 +773,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-4",
+      "transport_id": "IN-П-4",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -790,7 +790,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-2",
+      "transport_id": "IN-К-2",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Вашингтон",
@@ -807,7 +807,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-4",
+      "transport_id": "IN-П-4",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -824,7 +824,7 @@
     {
       "sender_id": 221636517,
       "sender_name": "Мария Абрамович",
-      "transport_id": "XX-К-3",
+      "transport_id": "IN-К-3",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Вашингтон",
@@ -858,7 +858,7 @@
     {
       "sender_id": 240367867,
       "sender_name": "Дарья Долгова",
-      "transport_id": "XX-К-4",
+      "transport_id": "IN-К-4",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Ближний Восток",
@@ -909,7 +909,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-1",
+      "transport_id": "IN-П-1",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -943,7 +943,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-2",
+      "transport_id": "IN-П-2",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -977,7 +977,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-3",
+      "transport_id": "IN-П-3",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -1028,7 +1028,7 @@
     {
       "sender_id": 240367867,
       "sender_name": "Дарья Долгова",
-      "transport_id": "XX-К-7",
+      "transport_id": "ME-К-7",
       "transport_type": "корабль",
       "hub_from": "Ближний Восток",
       "hub_to": "Вашингтон",
@@ -1045,7 +1045,7 @@
     {
       "sender_id": 414292250,
       "sender_name": "Елизавета Чахеева",
-      "transport_id": "XX-С-1",
+      "transport_id": "IN-С-1",
       "transport_type": "самолёт",
       "hub_from": "Индия",
       "hub_to": "Германия",
@@ -1062,7 +1062,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-6",
+      "transport_id": "LA-К-6",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Вашингтон",
@@ -1096,7 +1096,7 @@
     {
       "sender_id": 240367867,
       "sender_name": "Дарья Долгова",
-      "transport_id": "XX-К-9",
+      "transport_id": "IN-К-9",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Ближний Восток",
@@ -1113,7 +1113,7 @@
     {
       "sender_id": 444586187,
       "sender_name": "Вика Каширина",
-      "transport_id": "XX-К-9",
+      "transport_id": "IN-К-9",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Франция",
@@ -1130,7 +1130,7 @@
     {
       "sender_id": 444586187,
       "sender_name": "Вика Каширина",
-      "transport_id": "XX-К-9",
+      "transport_id": "IN-К-9",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Франция",
@@ -1147,7 +1147,7 @@
     {
       "sender_id": 444586187,
       "sender_name": "Вика Каширина",
-      "transport_id": "XX-К-9",
+      "transport_id": "IN-К-9",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Франция",
@@ -1164,7 +1164,7 @@
     {
       "sender_id": 444586187,
       "sender_name": "Вика Каширина",
-      "transport_id": "XX-К-9",
+      "transport_id": "IN-К-9",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Франция",
@@ -1181,7 +1181,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-1",
+      "transport_id": "IN-П-1",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -1198,7 +1198,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-3",
+      "transport_id": "IN-П-3",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -1232,7 +1232,7 @@
     {
       "sender_id": 426556790,
       "sender_name": "Андрей Сургучев",
-      "transport_id": "XX-К-2",
+      "transport_id": "IN-К-2",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Пекин",
@@ -1249,7 +1249,7 @@
     {
       "sender_id": 426556790,
       "sender_name": "Андрей Сургучев",
-      "transport_id": "XX-К-3",
+      "transport_id": "IN-К-3",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Пекин",
@@ -1358,7 +1358,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-1",
+      "transport_id": "IN-П-1",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -1473,7 +1473,7 @@
     {
       "sender_id": 871407253,
       "sender_name": "Руслан",
-      "transport_id": "XX-П-4",
+      "transport_id": "IN-П-4",
       "transport_type": "поезд",
       "hub_from": "Индия",
       "hub_to": "Новороссийск",
@@ -1519,7 +1519,7 @@
     {
       "sender_id": 444586187,
       "sender_name": "Вика Каширина",
-      "transport_id": "XX-С-1",
+      "transport_id": "IN-С-1",
       "transport_type": "самолёт",
       "hub_from": "Индия",
       "hub_to": "Франция",
@@ -1588,7 +1588,7 @@
     {
       "sender_id": 426556790,
       "sender_name": "Андрей Сургучев",
-      "transport_id": "XX-К-1",
+      "transport_id": "IN-К-1",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Пекин",
@@ -1611,7 +1611,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-6",
+      "transport_id": "LA-К-6",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Техас",
@@ -1634,7 +1634,7 @@
     {
       "sender_id": 240367867,
       "sender_name": "Дарья Долгова",
-      "transport_id": "XX-К-2",
+      "transport_id": "IN-К-2",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Ближний Восток",
@@ -1680,7 +1680,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-11",
+      "transport_id": "LA-К-11",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Польша",
@@ -1703,7 +1703,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-8",
+      "transport_id": "AF-К-8",
       "transport_type": "корабль",
       "hub_from": "Африка",
       "hub_to": "Техас",
@@ -1726,7 +1726,7 @@
     {
       "sender_id": 350870152,
       "sender_name": "Валерия Кутулуцкая",
-      "transport_id": "XX-К-8",
+      "transport_id": "AF-К-8",
       "transport_type": "корабль",
       "hub_from": "Африка",
       "hub_to": "Техас",
@@ -1822,7 +1822,7 @@
     },
     {
       "waybill_id": 62,
-      "transport_id": "XX-К-6",
+      "transport_id": "LA-К-6",
       "transport_type": "корабль",
       "hub_from": "Латинская Америка",
       "hub_to": "Техас",
@@ -1834,7 +1834,7 @@
     },
     {
       "waybill_id": 63,
-      "transport_id": "XX-К-2",
+      "transport_id": "IN-К-2",
       "transport_type": "корабль",
       "hub_from": "Индия",
       "hub_to": "Ближний Восток",
@@ -1846,7 +1846,7 @@
     },
     {
       "waybill_id": 67,
-      "transport_id": "XX-К-8",
+      "transport_id": "AF-К-8",
       "transport_type": "корабль",
       "hub_from": "Африка",
       "hub_to": "Техас",

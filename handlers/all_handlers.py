@@ -13,6 +13,7 @@ labeler = BotLabeler()
 
 # Единое хранилище сессий для всех диалогов
 _S = {}  # {user_id: {"type": ..., "step": ..., "data": {...}}}
+
 # Загружаем кастомные хабы при старте
 try:
     import json as _json
@@ -21,10 +22,14 @@ try:
         TRACKED_HUBS[_h] = _d
         if _h not in ALL_HUBS:
             ALL_HUBS.append(_h)
+    # Загружаем коды кастомных хабов
+    for _h, _c in _st.get("hub_codes", {}).items():
+        HUB_COUNTRY_CODE[_h] = _c
     if _st.get("custom_hubs"):
-        print(f"[hubs] Загружено кастомных хабов: {list(_st['custom_hubs'].keys())}")
+        print(f"[hubs] Загружено: {list(_st['custom_hubs'].keys())}")
 except Exception as _e:
     print(f"[hubs] Ошибка загрузки: {_e}")
+
 HUBS_TEXT = "\n".join([f"• {h}" for h in ALL_HUBS])
 
 
@@ -1095,24 +1100,82 @@ async def dialog_router(message: Message):
         elif step == "add_ts_hub":
             found = next((h for h in ALL_HUBS if h.lower() == text.lower()), None)
             if not found:
-                # Принимаем любое название хаба даже если не в списке
                 found = text.strip()
-            t_type = session["data"]["ts_type"]
+            session["data"]["ts_hub"] = found
+
+            # Если хаб известный — код уже есть, пропускаем вопрос
             from data import HUB_COUNTRY_CODE
-            code = HUB_COUNTRY_CODE.get(found, "XX")
+            known_code = HUB_COUNTRY_CODE.get(found)
+            if known_code:
+                session["data"]["ts_code"] = known_code
+                session["step"] = "add_ts_confirm"
+                t_type = session["data"]["ts_type"]
+                num = storage.next_transport_number(known_code, t_type)
+                letter = {"корабль": "К", "поезд": "П", "самолёт": "С"}[t_type]
+                new_id = f"{known_code}-{letter}-{num}"
+                session["data"]["ts_id"] = new_id
+                await message.answer(
+                    f"Хаб: {found} ✅\nКод: {known_code}\n\nБудущий ID: {new_id}\n\nПодтвердить?",
+                    keyboard=(Keyboard(one_time=True)
+                        .add(Text("✅ Добавить"), color=KeyboardButtonColor.POSITIVE)
+                        .add(Text("❌ Отмена"), color=KeyboardButtonColor.NEGATIVE)
+                        .get_json())
+                )
+            else:
+                # Кастомный хаб — спрашиваем код
+                session["step"] = "add_ts_code"
+                await message.answer(
+                    f"Хаб: {found} ✅\n\n"
+                    f"Введи код региона для нумерации (2-4 буквы):\n"
+                    f"Примеры: IN, ME, LA, AF, СНГ, ЮА",
+                    keyboard=kb_cancel()
+                )
+
+        elif step == "add_ts_code":
+            code = text.strip().upper()
+            if len(code) < 1 or len(code) > 5:
+                await message.answer("Код должен быть от 1 до 5 символов.", keyboard=kb_cancel())
+                return
+            session["data"]["ts_code"] = code
+            session["step"] = "add_ts_confirm"
+            t_type = session["data"]["ts_type"]
+            found = session["data"]["ts_hub"]
             num = storage.next_transport_number(code, t_type)
             letter = {"корабль": "К", "поезд": "П", "самолёт": "С"}[t_type]
             new_id = f"{code}-{letter}-{num}"
-            storage.add_transport({
-                "id": new_id, "type": t_type,
-                "hub": found, "country": code, "status": "свободен"
-            })
-            del _S[uid]
+            session["data"]["ts_id"] = new_id
             await message.answer(
-                f"✅ Транспорт добавлен!\n\n"
-                f"ID: {new_id}\nТип: {t_type}\nХаб: {found}",
-                keyboard=kb_master()
+                f"Код: {code} ✅\n\nБудущий ID транспорта: {new_id}\nХаб: {found}\n\nПодтвердить?",
+                keyboard=(Keyboard(one_time=True)
+                    .add(Text("✅ Добавить"), color=KeyboardButtonColor.POSITIVE)
+                    .add(Text("❌ Отмена"), color=KeyboardButtonColor.NEGATIVE)
+                    .get_json())
             )
+
+        elif step == "add_ts_confirm":
+            if text == "✅ Добавить":
+                t_type = session["data"]["ts_type"]
+                found = session["data"]["ts_hub"]
+                code = session["data"]["ts_code"]
+                new_id = session["data"]["ts_id"]
+                storage.add_transport({
+                    "id": new_id, "type": t_type,
+                    "hub": found, "country": code, "status": "свободен"
+                })
+                # Сохраняем код для этого хаба на будущее
+                state = storage.get_state()
+                if "hub_codes" not in state:
+                    state["hub_codes"] = {}
+                state["hub_codes"][found] = code
+                storage.save_state(state)
+                del _S[uid]
+                await message.answer(
+                    f"✅ Транспорт добавлен!\n\nID: {new_id}\nТип: {t_type}\nХаб: {found}",
+                    keyboard=kb_master()
+                )
+            else:
+                del _S[uid]
+                await message.answer("Отменено.", keyboard=kb_master())
 
         elif step == "hub_action":
             if text == "➕ Добавить хаб":
