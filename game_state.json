@@ -1,0 +1,2039 @@
+{
+  "players": {
+    "444586187": {
+      "name": "Вика Каширина",
+      "country": "Франция",
+      "hub": "Франция",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "414292250": {
+      "name": "Елизавета Чахеева",
+      "country": "Европа, Польша",
+      "hub": "Польша",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "426556790": {
+      "name": "Андрей Сургучев",
+      "country": "Китай / Пекин",
+      "hub": "Пекин",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "447991456": {
+      "name": "Варвара Воркунова",
+      "country": "Китай",
+      "hub": "Шанхай",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "509205641": {
+      "name": "Андрей Щанькин",
+      "country": "Китай/Тайвань",
+      "hub": "Тайвань",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "221636517": {
+      "name": "Мария Абрамович",
+      "country": "Вашингтон",
+      "hub": "Вашингтон",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "350870152": {
+      "name": "Валерия Кутулуцкая",
+      "country": "США",
+      "hub": "Техас",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "315887384": {
+      "name": "Анна Чепрасова",
+      "country": "Великобритания",
+      "hub": "Великобритания",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "871407253": {
+      "name": "Руслан",
+      "country": "Россия",
+      "hub": "Усть-Луга",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "558406512": {
+      "name": "Аделина Яшкевич",
+      "country": "Россия",
+      "hub": "Владивосток",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "240367867": {
+      "name": "Дарья Долгова",
+      "country": "США",
+      "hub": "Калифорния",
+      "confirmed": true,
+      "cycles_missed": 0
+    },
+    "260528939": {
+      "name": "Дмитрий Прогушев",
+      "country": "Европа, Польша",
+      "hub": "Польша",
+      "confirmed": true,
+      "cycles_missed": 0
+    }
+  },
+  "masters": [],
+  "transport": [
+    {
+      "id": "CN-К-1",
+      "type": "корабль",
+      "hub": "Шанхай",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-К-2",
+      "type": "корабль",
+      "hub": "Шанхай",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-К-3",
+      "type": "корабль",
+      "hub": "Тайвань",
+      "country": "CN",
+      "status": "в рейсе"
+    },
+    {
+      "id": "RU-К-1",
+      "type": "корабль",
+      "hub": "Владивосток",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-К-2",
+      "type": "корабль",
+      "hub": "Владивосток",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-К-3",
+      "type": "корабль",
+      "hub": "Усть-Луга",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-К-4",
+      "type": "корабль",
+      "hub": "Усть-Луга",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-К-5",
+      "type": "корабль",
+      "hub": "Новороссийск",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "USA-К-1",
+      "type": "корабль",
+      "hub": "Калифорния",
+      "country": "USA",
+      "status": "свободен"
+    },
+    {
+      "id": "USA-К-2",
+      "type": "корабль",
+      "hub": "Калифорния",
+      "country": "USA",
+      "status": "свободен"
+    },
+    {
+      "id": "USA-К-3",
+      "type": "корабль",
+      "hub": "Техас",
+      "country": "USA",
+      "status": "в рейсе"
+    },
+    {
+      "id": "USA-К-4",
+      "type": "корабль",
+      "hub": "Вашингтон",
+      "country": "USA",
+      "status": "свободен"
+    },
+    {
+      "id": "USA-К-5",
+      "type": "корабль",
+      "hub": "Вашингтон",
+      "country": "USA",
+      "status": "свободен"
+    },
+    {
+      "id": "UK-К-1",
+      "type": "корабль",
+      "hub": "Великобритания",
+      "country": "UK",
+      "status": "свободен"
+    },
+    {
+      "id": "UK-К-2",
+      "type": "корабль",
+      "hub": "Великобритания",
+      "country": "UK",
+      "status": "свободен"
+    },
+    {
+      "id": "UK-К-3",
+      "type": "корабль",
+      "hub": "Великобритания",
+      "country": "UK",
+      "status": "свободен"
+    },
+    {
+      "id": "FR-К-1",
+      "type": "корабль",
+      "hub": "Франция",
+      "country": "FR",
+      "status": "свободен"
+    },
+    {
+      "id": "PL-К-1",
+      "type": "корабль",
+      "hub": "Польша",
+      "country": "PL",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-П-1",
+      "type": "поезд",
+      "hub": "Шанхай",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-П-2",
+      "type": "поезд",
+      "hub": "Пекин",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-П-1",
+      "type": "поезд",
+      "hub": "Владивосток",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-П-2",
+      "type": "поезд",
+      "hub": "Владивосток",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-П-3",
+      "type": "поезд",
+      "hub": "Усть-Луга",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-П-4",
+      "type": "поезд",
+      "hub": "Новороссийск",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "FR-П-1",
+      "type": "поезд",
+      "hub": "Франция",
+      "country": "FR",
+      "status": "свободен"
+    },
+    {
+      "id": "FR-П-2",
+      "type": "поезд",
+      "hub": "Франция",
+      "country": "FR",
+      "status": "свободен"
+    },
+    {
+      "id": "DE-П-1",
+      "type": "поезд",
+      "hub": "Германия",
+      "country": "DE",
+      "status": "свободен"
+    },
+    {
+      "id": "PL-П-1",
+      "type": "поезд",
+      "hub": "Польша",
+      "country": "PL",
+      "status": "свободен"
+    },
+    {
+      "id": "PL-П-2",
+      "type": "поезд",
+      "hub": "Польша",
+      "country": "PL",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-С-1",
+      "type": "самолёт",
+      "hub": "Шанхай",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-С-2",
+      "type": "самолёт",
+      "hub": "Шанхай",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-С-3",
+      "type": "самолёт",
+      "hub": "Тайвань",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "CN-С-4",
+      "type": "самолёт",
+      "hub": "Пекин",
+      "country": "CN",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-С-1",
+      "type": "самолёт",
+      "hub": "Владивосток",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "RU-С-2",
+      "type": "самолёт",
+      "hub": "Новороссийск",
+      "country": "RU",
+      "status": "свободен"
+    },
+    {
+      "id": "USA-С-1",
+      "type": "самолёт",
+      "hub": "Калифорния",
+      "country": "USA",
+      "status": "в рейсе"
+    },
+    {
+      "id": "USA-С-2",
+      "type": "самолёт",
+      "hub": "Вашингтон",
+      "country": "USA",
+      "status": "в рейсе"
+    },
+    {
+      "id": "UK-С-1",
+      "type": "самолёт",
+      "hub": "Великобритания",
+      "country": "UK",
+      "status": "в рейсе"
+    },
+    {
+      "id": "FR-С-1",
+      "type": "самолёт",
+      "hub": "Франция",
+      "country": "FR",
+      "status": "свободен"
+    },
+    {
+      "id": "DE-С-1",
+      "type": "самолёт",
+      "hub": "Германия",
+      "country": "DE",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-1",
+      "type": "корабль",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-2",
+      "type": "корабль",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "в рейсе"
+    },
+    {
+      "id": "XX-К-3",
+      "type": "корабль",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-4",
+      "type": "корабль",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-П-1",
+      "type": "поезд",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-П-2",
+      "type": "поезд",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-С-1",
+      "type": "самолёт",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-П-3",
+      "type": "поезд",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-5",
+      "type": "корабль",
+      "hub": "Техас",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-6",
+      "type": "корабль",
+      "hub": "Латинская Америка",
+      "country": "XX",
+      "status": "в рейсе"
+    },
+    {
+      "id": "XX-К-7",
+      "type": "корабль",
+      "hub": "Ближний Восток",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-8",
+      "type": "корабль",
+      "hub": "Африка",
+      "country": "XX",
+      "status": "в рейсе"
+    },
+    {
+      "id": "XX-П-4",
+      "type": "поезд",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-9",
+      "type": "корабль",
+      "hub": "Индия",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-10",
+      "type": "корабль",
+      "hub": "Ближний Восток",
+      "country": "XX",
+      "status": "свободен"
+    },
+    {
+      "id": "XX-К-11",
+      "type": "корабль",
+      "hub": "Латинская Америка",
+      "country": "XX",
+      "status": "свободен"
+    }
+  ],
+  "waybills": [
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "USA-К-4",
+      "transport_type": "корабль",
+      "hub_from": "Вашингтон",
+      "hub_to": "Пекин",
+      "goods": "Атом",
+      "goods_amount": 8,
+      "fuel_amount": 9,
+      "fuel_country": "Америка",
+      "arrival_time": "15:10",
+      "created_at": "26.05 14:15",
+      "is_smuggling": false,
+      "id": 1,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "USA-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Техас",
+      "hub_to": "Польша",
+      "goods": "Войска",
+      "goods_amount": 50,
+      "fuel_amount": 5,
+      "fuel_country": "Техас",
+      "arrival_time": "16.10",
+      "created_at": "26.05 15:22",
+      "is_smuggling": false,
+      "id": 2,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Вашингтон",
+      "goods": "Авто",
+      "goods_amount": 20,
+      "fuel_amount": 8,
+      "fuel_country": "Индия",
+      "arrival_time": "80",
+      "created_at": "26.05 15:28",
+      "is_smuggling": false,
+      "id": 3,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 558406512,
+      "sender_name": "Аделина Яшкевич",
+      "transport_id": "XX-П-1",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Металл",
+      "goods_amount": 10,
+      "fuel_amount": 4,
+      "fuel_country": "Индия",
+      "arrival_time": "15:55",
+      "created_at": "26.05 15:35",
+      "is_smuggling": false,
+      "id": 4,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 558406512,
+      "sender_name": "Аделина Яшкевич",
+      "transport_id": "XX-П-2",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Металл",
+      "goods_amount": 10,
+      "fuel_amount": 4,
+      "fuel_country": "Индия",
+      "arrival_time": "15:56",
+      "created_at": "26.05 15:36",
+      "is_smuggling": false,
+      "id": 5,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-5",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Вашингтон",
+      "goods": "Углеводороды",
+      "goods_amount": 38,
+      "fuel_amount": 2,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "20",
+      "created_at": "26.05 15:38",
+      "is_smuggling": false,
+      "id": 6,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 558406512,
+      "sender_name": "Аделина Яшкевич",
+      "transport_id": "XX-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Станки",
+      "goods_amount": 2,
+      "fuel_amount": 2,
+      "fuel_country": "Индия",
+      "arrival_time": "15:49",
+      "created_at": "26.05 15:39",
+      "is_smuggling": false,
+      "id": 7,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-5",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Техас",
+      "goods": "Металл",
+      "goods_amount": 15,
+      "fuel_amount": 2,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "16:03",
+      "created_at": "26.05 15:43",
+      "is_smuggling": false,
+      "id": 8,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-2",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Пища",
+      "goods_amount": 10,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "16:04",
+      "created_at": "26.05 15:44",
+      "is_smuggling": false,
+      "id": 9,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-3",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Металл",
+      "goods_amount": 3,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "16:06",
+      "created_at": "26.05 15:46",
+      "is_smuggling": false,
+      "id": 10,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "USA-К-5",
+      "transport_type": "корабль",
+      "hub_from": "Вашингтон",
+      "hub_to": "Ближний Восток",
+      "goods": "Робототехника",
+      "goods_amount": 1,
+      "fuel_amount": 2,
+      "fuel_country": "Вашингтон",
+      "arrival_time": "16.08",
+      "created_at": "26.05 15:48",
+      "is_smuggling": false,
+      "id": 11,
+      "status": "отклонена"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Владивосток",
+      "hub_to": "Шанхай",
+      "goods": "Углеводороды",
+      "goods_amount": 31,
+      "fuel_amount": 1,
+      "fuel_country": "Китай",
+      "arrival_time": "16:00",
+      "created_at": "26.05 15:50",
+      "is_smuggling": false,
+      "id": 12,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-2",
+      "transport_type": "корабль",
+      "hub_from": "Владивосток",
+      "hub_to": "Шанхай",
+      "goods": "Углеводороды",
+      "goods_amount": 31,
+      "fuel_amount": 1,
+      "fuel_country": "Китай",
+      "arrival_time": "16:02",
+      "created_at": "26.05 15:52",
+      "is_smuggling": false,
+      "id": 13,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "USA-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Техас",
+      "hub_to": "Польша",
+      "goods": "Войска",
+      "goods_amount": 50,
+      "fuel_amount": 6,
+      "fuel_country": "Техас",
+      "arrival_time": "16.53",
+      "created_at": "26.05 15:53",
+      "is_smuggling": false,
+      "id": 14,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-7",
+      "transport_type": "корабль",
+      "hub_from": "Ближний Восток",
+      "hub_to": "Шанхай",
+      "goods": "Углеводороды",
+      "goods_amount": 24,
+      "fuel_amount": 6,
+      "fuel_country": "Ближний Восток",
+      "arrival_time": "16:54",
+      "created_at": "26.05 15:54",
+      "is_smuggling": false,
+      "id": 15,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-8",
+      "transport_type": "корабль",
+      "hub_from": "Африка",
+      "hub_to": "Техас",
+      "goods": "Углеводороды",
+      "goods_amount": 20,
+      "fuel_amount": 6,
+      "fuel_country": "Техас",
+      "arrival_time": "12.20",
+      "created_at": "27.05 11:21",
+      "is_smuggling": false,
+      "id": 16,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-6",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Вашингтон",
+      "goods": "Пища",
+      "goods_amount": 6,
+      "fuel_amount": 2,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "11:43",
+      "created_at": "27.05 11:23",
+      "is_smuggling": false,
+      "id": 17,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-4",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Атом",
+      "goods_amount": 2,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "20",
+      "created_at": "27.05 11:25",
+      "is_smuggling": false,
+      "id": 18,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-2",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Вашингтон",
+      "goods": "Авто",
+      "goods_amount": 20,
+      "fuel_amount": 11,
+      "fuel_country": "Индия",
+      "arrival_time": "12:36",
+      "created_at": "27.05 11:26",
+      "is_smuggling": false,
+      "id": 19,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-4",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Атом",
+      "goods_amount": 2,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "11:50",
+      "created_at": "27.05 11:30",
+      "is_smuggling": false,
+      "id": 20,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "XX-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Вашингтон",
+      "goods": "Металл",
+      "goods_amount": 5,
+      "fuel_amount": 11,
+      "fuel_country": "Индия",
+      "arrival_time": "12:41",
+      "created_at": "27.05 11:31",
+      "is_smuggling": false,
+      "id": 21,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "USA-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Калифорния",
+      "hub_to": "Ближний Восток",
+      "goods": "Робототехника",
+      "goods_amount": 1,
+      "fuel_amount": 1,
+      "fuel_country": "Калифорния",
+      "arrival_time": "11.49",
+      "created_at": "27.05 11:39",
+      "is_smuggling": false,
+      "id": 22,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "XX-К-4",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Ближний Восток",
+      "goods": "Другое",
+      "goods_amount": 2,
+      "fuel_amount": 2,
+      "fuel_country": "Индия",
+      "arrival_time": "12.07",
+      "created_at": "27.05 11:47",
+      "is_smuggling": false,
+      "id": 23,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Польша",
+      "goods": "Углеводороды",
+      "goods_amount": 50,
+      "fuel_amount": 2,
+      "fuel_country": "Россия",
+      "arrival_time": "12:12",
+      "created_at": "27.05 11:52",
+      "is_smuggling": false,
+      "id": 24,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 414292250,
+      "sender_name": "Елизавета Чахеева",
+      "transport_id": "PL-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Польша",
+      "hub_to": "Усть-Луга",
+      "goods": "Фарма",
+      "goods_amount": 25,
+      "fuel_amount": 2,
+      "fuel_country": "Польша",
+      "arrival_time": "12:02",
+      "created_at": "27.05 11:52",
+      "is_smuggling": false,
+      "id": 25,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-1",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Хайтек",
+      "goods_amount": 9,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "12:24",
+      "created_at": "27.05 12:04",
+      "is_smuggling": false,
+      "id": 26,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 221636517,
+      "sender_name": "Мария Абрамович",
+      "transport_id": "CN-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Тайвань",
+      "hub_to": "Калифорния",
+      "goods": "Хайтек",
+      "goods_amount": 40,
+      "fuel_amount": 4,
+      "fuel_country": "Тайвань",
+      "arrival_time": "12:44",
+      "created_at": "27.05 12:04",
+      "is_smuggling": false,
+      "id": 27,
+      "status": "отклонена"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-2",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Металл",
+      "goods_amount": 10,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "12:26",
+      "created_at": "27.05 12:07",
+      "is_smuggling": false,
+      "id": 28,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин",
+      "transport_id": "CN-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Тайвань",
+      "hub_to": "Калифорния",
+      "goods": "Хайтек",
+      "goods_amount": 40,
+      "fuel_amount": 4,
+      "fuel_country": "Тайвань",
+      "arrival_time": "12:49",
+      "created_at": "27.05 12:09",
+      "is_smuggling": false,
+      "id": 29,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-3",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Металл",
+      "goods_amount": 6,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "12:29",
+      "created_at": "27.05 12:09",
+      "is_smuggling": false,
+      "id": 30,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Великобритания",
+      "goods": "Углеводороды",
+      "goods_amount": 30,
+      "fuel_amount": 3,
+      "fuel_country": "Россия",
+      "arrival_time": "12:44",
+      "created_at": "27.05 12:14",
+      "is_smuggling": false,
+      "id": 31,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-4",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Польша",
+      "goods": "Углеводороды",
+      "goods_amount": 50,
+      "fuel_amount": 0,
+      "fuel_country": "Россия",
+      "arrival_time": "12:17",
+      "created_at": "27.05 12:17",
+      "is_smuggling": false,
+      "id": 32,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "XX-К-7",
+      "transport_type": "корабль",
+      "hub_from": "Ближний Восток",
+      "hub_to": "Вашингтон",
+      "goods": "Углеводороды",
+      "goods_amount": 50,
+      "fuel_amount": 7,
+      "fuel_country": "Ближний Восток",
+      "arrival_time": "13.34",
+      "created_at": "27.05 12:24",
+      "is_smuggling": false,
+      "id": 33,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 414292250,
+      "sender_name": "Елизавета Чахеева",
+      "transport_id": "XX-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Индия",
+      "hub_to": "Германия",
+      "goods": "Другое",
+      "goods_amount": 1,
+      "fuel_amount": 2,
+      "fuel_country": "Индия",
+      "arrival_time": "12:35",
+      "created_at": "27.05 12:25",
+      "is_smuggling": false,
+      "id": 34,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-6",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Вашингтон",
+      "goods": "Текстиль",
+      "goods_amount": 28,
+      "fuel_amount": 2,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "12.47",
+      "created_at": "27.05 12:27",
+      "is_smuggling": false,
+      "id": 35,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "CN-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Шанхай",
+      "hub_to": "Владивосток",
+      "goods": "Другое",
+      "goods_amount": 7,
+      "fuel_amount": 1,
+      "fuel_country": "Китай",
+      "arrival_time": "12:37",
+      "created_at": "27.05 12:27",
+      "is_smuggling": false,
+      "id": 36,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "XX-К-9",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Ближний Восток",
+      "goods": "Станки",
+      "goods_amount": 2,
+      "fuel_amount": 2,
+      "fuel_country": "Индия",
+      "arrival_time": "12.51",
+      "created_at": "27.05 12:31",
+      "is_smuggling": false,
+      "id": 37,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "XX-К-9",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Франция",
+      "goods": "Хайтек",
+      "goods_amount": 10,
+      "fuel_amount": 8,
+      "fuel_country": "Индия",
+      "arrival_time": "8",
+      "created_at": "27.05 12:31",
+      "is_smuggling": false,
+      "id": 38,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "XX-К-9",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Франция",
+      "goods": "Пища",
+      "goods_amount": 10,
+      "fuel_amount": 8,
+      "fuel_country": "Индия",
+      "arrival_time": "8",
+      "created_at": "27.05 12:32",
+      "is_smuggling": false,
+      "id": 39,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "XX-К-9",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Франция",
+      "goods": "Текстиль",
+      "goods_amount": 1,
+      "fuel_amount": 8,
+      "fuel_country": "8",
+      "arrival_time": "8",
+      "created_at": "27.05 12:33",
+      "is_smuggling": false,
+      "id": 40,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "XX-К-9",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Франция",
+      "goods": "Авто",
+      "goods_amount": 9,
+      "fuel_amount": 8,
+      "fuel_country": "Индия",
+      "arrival_time": "8",
+      "created_at": "27.05 12:34",
+      "is_smuggling": false,
+      "id": 41,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-1",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Станки",
+      "goods_amount": 8,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "13:06",
+      "created_at": "27.05 12:46",
+      "is_smuggling": false,
+      "id": 42,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-3",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Самолёты (груз)",
+      "goods_amount": 8,
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "13:08",
+      "created_at": "27.05 12:48",
+      "is_smuggling": false,
+      "id": 43,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "CN-С-3",
+      "transport_type": "самолёт",
+      "hub_from": "Тайвань",
+      "hub_to": "Франция",
+      "goods": "Хайтек",
+      "goods_amount": 5,
+      "fuel_amount": 2,
+      "fuel_country": "тайвань",
+      "arrival_time": "12:00",
+      "created_at": "27.05 12:50",
+      "is_smuggling": false,
+      "id": 44,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "XX-К-2",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Пекин",
+      "goods": "Пища",
+      "goods_amount": 3,
+      "fuel_amount": 5,
+      "fuel_country": "Индия",
+      "arrival_time": "13:50",
+      "created_at": "27.05 12:58",
+      "is_smuggling": false,
+      "id": 45,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "XX-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Пекин",
+      "goods": "Хайтек",
+      "goods_amount": 1,
+      "fuel_amount": 5,
+      "fuel_country": "Индия",
+      "arrival_time": "14:00",
+      "created_at": "27.05 13:01",
+      "is_smuggling": false,
+      "id": 46,
+      "status": "отклонена"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Германия",
+      "goods": "Пища 12 ед.",
+      "goods_amount": 12,
+      "goods_list": [
+        {
+          "goods": "Пища",
+          "amount": 12
+        }
+      ],
+      "fuel_amount": 2,
+      "fuel_country": "Россия",
+      "arrival_time": "14:42",
+      "created_at": "27.05 14:22",
+      "is_smuggling": false,
+      "id": 47,
+      "status": "активна"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "USA-С-2",
+      "transport_type": "самолёт",
+      "hub_from": "Вашингтон",
+      "hub_to": "Великобритания",
+      "goods": "Хайтек 2 ед.",
+      "goods_amount": 2,
+      "goods_list": [
+        {
+          "goods": "Хайтек",
+          "amount": 2
+        }
+      ],
+      "fuel_amount": 1,
+      "fuel_country": "Великобритания",
+      "arrival_time": "14.42",
+      "created_at": "27.05 14:34",
+      "is_smuggling": false,
+      "id": 48,
+      "status": "активна"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-5",
+      "transport_type": "корабль",
+      "hub_from": "Новороссийск",
+      "hub_to": "Ближний Восток",
+      "goods": "Углеводороды 12 ед.",
+      "goods_amount": 12,
+      "goods_list": [
+        {
+          "goods": "Углеводороды",
+          "amount": 12
+        }
+      ],
+      "fuel_amount": 1,
+      "fuel_country": "Россия",
+      "arrival_time": "14:56",
+      "created_at": "27.05 14:46",
+      "is_smuggling": false,
+      "id": 49,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "USA-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Техас",
+      "hub_to": "Африка",
+      "goods": "Металл 8 ед.",
+      "goods_amount": 8,
+      "goods_list": [
+        {
+          "goods": "Металл",
+          "amount": 8
+        }
+      ],
+      "fuel_amount": 6,
+      "fuel_country": "Техас",
+      "arrival_time": "15.47",
+      "created_at": "27.05 14:47",
+      "is_smuggling": false,
+      "id": 50,
+      "status": "активна"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-1",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Авто 6 ед.",
+      "goods_amount": 6,
+      "goods_list": [
+        {
+          "goods": "Авто",
+          "amount": 6
+        }
+      ],
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "15:10",
+      "created_at": "27.05 14:51",
+      "is_smuggling": false,
+      "id": 51,
+      "status": "ожидает_подтверждения"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-4",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Великобритания",
+      "goods": "Пища 7 ед.",
+      "goods_amount": 7,
+      "goods_list": [
+        {
+          "goods": "Пища",
+          "amount": 7
+        }
+      ],
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "13:33",
+      "created_at": "27.05 14:53",
+      "is_smuggling": false,
+      "id": 52,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин",
+      "transport_id": "CN-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Тайвань",
+      "hub_to": "Калифорния",
+      "goods": "Хайтек 25 ед.",
+      "goods_amount": 25,
+      "goods_list": [
+        {
+          "goods": "Хайтек",
+          "amount": 25
+        }
+      ],
+      "fuel_amount": 4,
+      "fuel_country": "Тайвань",
+      "arrival_time": "15:35",
+      "created_at": "27.05 14:55",
+      "is_smuggling": false,
+      "id": 53,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "UK-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Великобритания",
+      "hub_to": "Ближний Восток",
+      "goods": "Другое 1 ед.",
+      "goods_amount": 1,
+      "goods_list": [
+        {
+          "goods": "Другое",
+          "amount": 1
+        }
+      ],
+      "fuel_amount": 1,
+      "fuel_country": "Великобритания",
+      "arrival_time": "15.06",
+      "created_at": "27.05 14:56",
+      "is_smuggling": false,
+      "id": 54,
+      "status": "активна"
+    },
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "CN-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Шанхай",
+      "hub_to": "Новороссийск",
+      "goods": "Другое 22 ед.",
+      "goods_amount": 22,
+      "goods_list": [
+        {
+          "goods": "Другое",
+          "amount": 22
+        }
+      ],
+      "fuel_amount": 10,
+      "fuel_country": "Китай",
+      "arrival_time": "15:40",
+      "created_at": "27.05 14:59",
+      "is_smuggling": false,
+      "id": 55,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "XX-П-4",
+      "transport_type": "поезд",
+      "hub_from": "Индия",
+      "hub_to": "Новороссийск",
+      "goods": "Оружие 6 ед.",
+      "goods_amount": 6,
+      "goods_list": [
+        {
+          "goods": "Оружие",
+          "amount": 6
+        }
+      ],
+      "fuel_amount": 4,
+      "fuel_country": "Россия",
+      "arrival_time": "15:21",
+      "created_at": "27.05 15:01",
+      "is_smuggling": false,
+      "id": 56,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "USA-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Калифорния",
+      "hub_to": "Тайвань",
+      "goods": "Другое 2 ед.",
+      "goods_amount": 2,
+      "goods_list": [
+        {
+          "goods": "Другое",
+          "amount": 2
+        }
+      ],
+      "fuel_amount": 1,
+      "fuel_country": "Калифорния",
+      "arrival_time": "15.13",
+      "created_at": "27.05 15:03",
+      "is_smuggling": false,
+      "id": 57,
+      "status": "активна"
+    },
+    {
+      "sender_id": 444586187,
+      "sender_name": "Вика Каширина",
+      "transport_id": "XX-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Индия",
+      "hub_to": "Франция",
+      "goods": "Другое 1 ед.",
+      "goods_amount": 1,
+      "goods_list": [
+        {
+          "goods": "Другое",
+          "amount": 1
+        }
+      ],
+      "fuel_amount": 1,
+      "fuel_country": "индия",
+      "arrival_time": "15:15",
+      "created_at": "27.05 15:05",
+      "is_smuggling": false,
+      "id": 58,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 871407253,
+      "sender_name": "Руслан",
+      "transport_id": "RU-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Усть-Луга",
+      "hub_to": "Германия",
+      "goods": "Углеводороды 10 ед.",
+      "goods_amount": 10,
+      "goods_list": [
+        {
+          "goods": "Углеводороды",
+          "amount": 10
+        }
+      ],
+      "fuel_amount": 0,
+      "fuel_country": "Россия",
+      "arrival_time": "15:05",
+      "created_at": "27.05 15:06",
+      "is_smuggling": false,
+      "id": 59,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин",
+      "transport_id": "CN-С-3",
+      "transport_type": "самолёт",
+      "hub_from": "Тайвань",
+      "hub_to": "Ближний Восток",
+      "goods": "Хайтек 5 ед.",
+      "goods_amount": 5,
+      "goods_list": [
+        {
+          "goods": "Хайтек",
+          "amount": 5
+        }
+      ],
+      "fuel_amount": 2,
+      "fuel_country": "Тайвань",
+      "arrival_time": "15:27",
+      "created_at": "27.05 15:07",
+      "is_smuggling": false,
+      "id": 60,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 426556790,
+      "sender_name": "Андрей Сургучев",
+      "transport_id": "XX-К-1",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Пекин",
+      "goods": "Другое 10 ед.",
+      "goods_amount": 10,
+      "goods_list": [
+        {
+          "goods": "Другое",
+          "amount": 10
+        }
+      ],
+      "fuel_amount": 5,
+      "fuel_country": "Индия",
+      "arrival_time": "16:02",
+      "created_at": "27.05 15:12",
+      "is_smuggling": false,
+      "id": 61,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-6",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Техас",
+      "goods": "Оружие 41 ед.",
+      "goods_amount": 41,
+      "goods_list": [
+        {
+          "goods": "Оружие",
+          "amount": 41
+        }
+      ],
+      "fuel_amount": 2,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "15.40",
+      "created_at": "27.05 15:20",
+      "is_smuggling": false,
+      "id": 62,
+      "status": "активна"
+    },
+    {
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова",
+      "transport_id": "XX-К-2",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Ближний Восток",
+      "goods": "Станки 2 ед.",
+      "goods_amount": 2,
+      "goods_list": [
+        {
+          "goods": "Станки",
+          "amount": 2
+        }
+      ],
+      "fuel_amount": 2,
+      "fuel_country": "Индия",
+      "arrival_time": "15.47",
+      "created_at": "27.05 15:27",
+      "is_smuggling": false,
+      "id": 63,
+      "status": "активна"
+    },
+    {
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин",
+      "transport_id": "CN-С-3",
+      "transport_type": "самолёт",
+      "hub_from": "Тайвань",
+      "hub_to": "Ближний Восток",
+      "goods": "Хайтек 5 ед.",
+      "goods_amount": 5,
+      "goods_list": [
+        {
+          "goods": "Хайтек",
+          "amount": 5
+        }
+      ],
+      "fuel_amount": 2,
+      "fuel_country": "Тайвань",
+      "arrival_time": "15:40",
+      "created_at": "27.05 15:30",
+      "is_smuggling": false,
+      "id": 64,
+      "status": "доставлен"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-11",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Польша",
+      "goods": "Оружие 6 ед.",
+      "goods_amount": 6,
+      "goods_list": [
+        {
+          "goods": "Оружие",
+          "amount": 6
+        }
+      ],
+      "fuel_amount": 7,
+      "fuel_country": "Латинская Америка",
+      "arrival_time": "16.57",
+      "created_at": "27.05 15:47",
+      "is_smuggling": false,
+      "id": 65,
+      "status": "ожидает_подтверждения"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-8",
+      "transport_type": "корабль",
+      "hub_from": "Африка",
+      "hub_to": "Техас",
+      "goods": "Углеводороды 14 ед.",
+      "goods_amount": 14,
+      "goods_list": [
+        {
+          "goods": "Углеводороды",
+          "amount": 14
+        }
+      ],
+      "fuel_amount": 6,
+      "fuel_country": "Африка",
+      "arrival_time": "16.55",
+      "created_at": "27.05 15:55",
+      "is_smuggling": false,
+      "id": 66,
+      "status": "ожидает_подтверждения"
+    },
+    {
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая",
+      "transport_id": "XX-К-8",
+      "transport_type": "корабль",
+      "hub_from": "Африка",
+      "hub_to": "Техас",
+      "goods": "Углеводороды 34 ед.",
+      "goods_amount": 34,
+      "goods_list": [
+        {
+          "goods": "Углеводороды",
+          "amount": 34
+        }
+      ],
+      "fuel_amount": 6,
+      "fuel_country": "Африка",
+      "arrival_time": "16.59",
+      "created_at": "27.05 15:59",
+      "is_smuggling": false,
+      "id": 67,
+      "status": "активна"
+    },
+    {
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин",
+      "transport_id": "CN-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Тайвань",
+      "hub_to": "Польша",
+      "goods": "Хайтек 20 ед.",
+      "goods_amount": 20,
+      "goods_list": [
+        {
+          "goods": "Хайтек",
+          "amount": 20
+        }
+      ],
+      "fuel_amount": 12,
+      "fuel_country": "Тайвань",
+      "arrival_time": "17:30",
+      "created_at": "27.05 16:01",
+      "is_smuggling": false,
+      "id": 68,
+      "status": "активна"
+    }
+  ],
+  "smuggling": [],
+  "active_trips": [
+    {
+      "waybill_id": 50,
+      "transport_id": "USA-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Техас",
+      "hub_to": "Африка",
+      "goods": "Металл 8 ед.",
+      "goods_amount": 8,
+      "arrival_time": "15.47",
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая"
+    },
+    {
+      "waybill_id": 48,
+      "transport_id": "USA-С-2",
+      "transport_type": "самолёт",
+      "hub_from": "Вашингтон",
+      "hub_to": "Великобритания",
+      "goods": "Хайтек 2 ед.",
+      "goods_amount": 2,
+      "arrival_time": "14.42",
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова"
+    },
+    {
+      "waybill_id": 54,
+      "transport_id": "UK-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Великобритания",
+      "hub_to": "Ближний Восток",
+      "goods": "Другое 1 ед.",
+      "goods_amount": 1,
+      "arrival_time": "15.06",
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова"
+    },
+    {
+      "waybill_id": 57,
+      "transport_id": "USA-С-1",
+      "transport_type": "самолёт",
+      "hub_from": "Калифорния",
+      "hub_to": "Тайвань",
+      "goods": "Другое 2 ед.",
+      "goods_amount": 2,
+      "arrival_time": "15.13",
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова"
+    },
+    {
+      "waybill_id": 62,
+      "transport_id": "XX-К-6",
+      "transport_type": "корабль",
+      "hub_from": "Латинская Америка",
+      "hub_to": "Техас",
+      "goods": "Оружие 41 ед.",
+      "goods_amount": 41,
+      "arrival_time": "15.40",
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая"
+    },
+    {
+      "waybill_id": 63,
+      "transport_id": "XX-К-2",
+      "transport_type": "корабль",
+      "hub_from": "Индия",
+      "hub_to": "Ближний Восток",
+      "goods": "Станки 2 ед.",
+      "goods_amount": 2,
+      "arrival_time": "15.47",
+      "sender_id": 240367867,
+      "sender_name": "Дарья Долгова"
+    },
+    {
+      "waybill_id": 67,
+      "transport_id": "XX-К-8",
+      "transport_type": "корабль",
+      "hub_from": "Африка",
+      "hub_to": "Техас",
+      "goods": "Углеводороды 34 ед.",
+      "goods_amount": 34,
+      "arrival_time": "16.59",
+      "sender_id": 350870152,
+      "sender_name": "Валерия Кутулуцкая"
+    },
+    {
+      "waybill_id": 68,
+      "transport_id": "CN-К-3",
+      "transport_type": "корабль",
+      "hub_from": "Тайвань",
+      "hub_to": "Польша",
+      "goods": "Хайтек 20 ед.",
+      "goods_amount": 20,
+      "arrival_time": "17:30",
+      "sender_id": 509205641,
+      "sender_name": "Андрей Щанькин"
+    }
+  ],
+  "docks_occupied": {
+    "Пекин": 0,
+    "Техас": 3,
+    "Шанхай": 0,
+    "Польша": 3,
+    "Вашингтон": 4,
+    "Ближний Восток": 3,
+    "Усть-Луга": 0,
+    "Калифорния": 0,
+    "Великобритания": 0,
+    "Владивосток": 0,
+    "Франция": 1,
+    "Германия": 1,
+    "Африка": 1,
+    "Новороссийск": 0
+  },
+  "cycle": 3,
+  "maintenance_paid": {
+    "0:USA-К-4": true,
+    "0:USA-К-5": true,
+    "0:USA-С-2": true,
+    "0:USA-К-3": true,
+    "0:CN-П-2": true,
+    "0:CN-С-4": true,
+    "0:CN-К-3": true,
+    "0:CN-С-3": true,
+    "0:PL-К-1": true,
+    "0:PL-П-1": true,
+    "0:PL-П-2": true,
+    "0:FR-К-1": true,
+    "0:FR-П-1": true,
+    "0:FR-П-2": true,
+    "0:FR-С-1": true,
+    "0:CN-К-1": true,
+    "0:CN-К-2": true,
+    "0:CN-П-1": true,
+    "0:CN-С-1": true,
+    "0:CN-С-2": true,
+    "0:RU-К-1": true,
+    "0:RU-К-2": true,
+    "0:RU-П-1": true,
+    "0:RU-П-2": true,
+    "0:RU-С-1": true,
+    "1:CN-К-1": true,
+    "1:CN-К-2": true,
+    "1:CN-П-1": true,
+    "1:CN-С-1": true,
+    "1:CN-С-2": true,
+    "1:USA-К-3": true,
+    "1:USA-К-4": true,
+    "1:USA-К-5": true,
+    "1:USA-С-2": true,
+    "1:FR-К-1": true,
+    "1:FR-П-1": true,
+    "1:FR-П-2": true,
+    "1:FR-С-1": true,
+    "1:PL-К-1": true,
+    "1:PL-П-1": true,
+    "1:PL-П-2": true,
+    "1:RU-К-3": true,
+    "1:RU-К-4": true,
+    "1:RU-П-3": true,
+    "1:UK-К-1": true,
+    "1:UK-К-2": true,
+    "1:UK-К-3": true,
+    "1:UK-С-1": true,
+    "1:RU-К-1": true,
+    "1:RU-К-2": true,
+    "1:RU-П-1": true,
+    "1:RU-П-2": true,
+    "1:RU-С-1": true,
+    "2:USA-К-3": true,
+    "2:XX-К-5": true,
+    "2:USA-К-5": true,
+    "2:USA-С-2": true,
+    "2:RU-К-3": true,
+    "2:RU-К-4": true,
+    "2:RU-П-3": true,
+    "2:FR-К-1": true,
+    "2:FR-П-1": true,
+    "2:FR-П-2": true,
+    "2:FR-С-1": true,
+    "2:CN-К-3": true,
+    "2:CN-С-3": true,
+    "2:UK-К-1": true,
+    "2:UK-К-2": true,
+    "2:UK-К-3": true,
+    "2:UK-С-1": true,
+    "2:RU-П-1": true,
+    "2:RU-П-2": true,
+    "2:RU-С-1": true,
+    "2:USA-К-4": true,
+    "2:CN-П-2": true,
+    "2:CN-С-4": true,
+    "2:PL-К-1": true,
+    "2:PL-П-1": true,
+    "2:PL-П-2": true,
+    "3:CN-К-3": true,
+    "3:CN-С-3": true,
+    "3:RU-К-3": true,
+    "3:RU-К-4": true,
+    "3:RU-П-3": true,
+    "3:FR-К-1": true,
+    "3:FR-П-1": true,
+    "3:FR-П-2": true,
+    "3:FR-С-1": true,
+    "3:RU-К-1": true,
+    "3:RU-К-2": true,
+    "3:RU-П-1": true,
+    "3:RU-П-2": true,
+    "3:RU-С-1": true,
+    "3:CN-П-2": true,
+    "3:CN-С-4": true,
+    "3:USA-К-3": true,
+    "3:XX-К-5": true,
+    "3:USA-К-4": true,
+    "3:USA-К-5": true,
+    "3:USA-С-2": true,
+    "3:UK-К-1": true,
+    "3:UK-К-2": true,
+    "3:UK-К-3": true,
+    "3:UK-С-1": true,
+    "3:CN-К-1": true,
+    "3:CN-К-2": true,
+    "3:CN-П-1": true,
+    "3:CN-С-1": true,
+    "3:CN-С-2": true,
+    "3:PL-К-1": true,
+    "3:PL-П-1": true,
+    "3:PL-П-2": true
+  },
+  "embargoes": [
+    {
+      "from": "Европа",
+      "to": "Россия",
+      "except": [
+        "Углеводороды",
+        "Фарма"
+      ]
+    },
+    {
+      "from": "Япония",
+      "to": "Россия",
+      "except": []
+    },
+    {
+      "from": "США",
+      "to": "Иран",
+      "except": []
+    },
+    {
+      "from": "Европа",
+      "to": "Иран",
+      "except": []
+    },
+    {
+      "from": "Россия",
+      "to": "США",
+      "except": []
+    }
+  ],
+  "custom_hubs": {
+    "Индия": 4,
+    "Латинская Америка": 4,
+    "Ближний Восток": 8,
+    "Африка": 5
+  }
+}
